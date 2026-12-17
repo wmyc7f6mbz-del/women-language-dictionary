@@ -3,8 +3,19 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>여자어 대사전 (300선 완결판)</title>
-   <meta name="google-site-verification" content="RIhQ0qFRn2VET9_o5IzyiDqR4FF4xYllHbMbaSVtc5g" /> 
+    <title>여자어 대사전 (Women Dictionary) - 진짜 속마음과 현명한 대처법</title>
+    <meta name="description" content="일상과 연애에서 자주 쓰이는 여자어 표현의 직역, 의역(진짜 속마음), 실전 대화 예시와 상황별 현명한 대처법을 총정리한 여자어 백과사전입니다." />
+    <meta name="google-site-verification" content="RIhQ0qFRn2VET9_o5IzyiDqR4FF4xYllHbMbaSVtc5g" />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://women-dictionary.com/" />
+    <meta property="og:title" content="여자어 대사전 - 그 말의 진짜 의미 번역기" />
+    <meta property="og:description" content="알쏭달쏭한 연애·일상 속 여자어, 지금 바로 진짜 뜻을 검색해 보세요!" />
+    <link rel="canonical" href="https://women-dictionary.com/" />
+
+    <!-- Google AdSense (중복 제거 완료) -->
+    <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6339568964008286"
+        crossorigin="anonymous"></script>
+
     <style>
         :root {
             --bg-color: #f8f9fa;
@@ -26,6 +37,7 @@
             background-color: var(--bg-color);
             color: var(--text-color);
             padding-bottom: 60px;
+            line-height: 1.6;
         }
 
         header {
@@ -37,10 +49,7 @@
             z-index: 100;
         }
 
-        .header-container {
-            max-width: 800px;
-            margin: 0 auto;
-        }
+        .header-container { max-width: 800px; margin: 0 auto; }
 
         h1 {
             font-size: 1.5rem;
@@ -55,6 +64,7 @@
             gap: 10px;
             justify-content: center;
             margin-bottom: 12px;
+            flex-wrap: wrap;
         }
 
         .action-btn {
@@ -72,11 +82,7 @@
         .action-btn.quiz-btn { background: #e7f5ff; color: var(--secondary-color); border-color: #a5d8ff; }
         .action-btn:hover { transform: scale(1.03); }
 
-        .search-box {
-            position: relative;
-            margin-bottom: 12px;
-        }
-
+        .search-box { position: relative; margin-bottom: 12px; }
         .search-box input {
             width: 100%;
             padding: 12px 20px;
@@ -108,44 +114,8 @@
             border-color: var(--primary-color);
         }
 
-        /* 📢 광고 영역 통합 스타일 */
-        .ad-container {
-            background-color: #f1f3f5;
-            border: 1px dashed #ced4da;
-            border-radius: 12px;
-            text-align: center;
-            padding: 15px;
-            margin: 16px 0;
-            display: flex;
-            flex-direction: column;
-            justify-content: center;
-            align-items: center;
-            min-height: 100px;
-            color: #868e96;
-            font-size: 0.85rem;
-        }
-
-        .ad-container.top-ad {
-            max-width: 800px;
-            margin: 16px auto 0;
-        }
-
-        .ad-container.bottom-ad {
-            max-width: 800px;
-            margin: 20px auto 0;
-        }
-
-        main {
-            max-width: 800px;
-            margin: 20px auto;
-            padding: 0 16px;
-        }
-
-        .dictionary-list {
-            display: flex;
-            flex-direction: column;
-            gap: 16px;
-        }
+        main { max-width: 800px; margin: 20px auto; padding: 0 16px; }
+        .dictionary-list { display: flex; flex-direction: column; gap: 16px; }
 
         .card {
             background: var(--card-bg);
@@ -174,7 +144,7 @@
 
         .meta-info { font-size: 0.8rem; color: #666; margin-bottom: 10px; }
         .section-title { font-weight: bold; font-size: 0.85rem; color: var(--primary-color); margin-top: 8px; }
-        .desc-text { font-size: 0.9rem; line-height: 1.4; color: #444; }
+        .desc-text { font-size: 0.9rem; line-height: 1.5; color: #444; }
 
         .example-box {
             background: var(--bg-color);
@@ -199,7 +169,24 @@
             margin-top: 12px;
             float: right;
         }
-        .share-btn:active { background: #e9ecef; }
+
+        .info-section {
+            background: var(--card-bg);
+            border-radius: 12px;
+            padding: 24px;
+            border: 1px solid var(--border-color);
+            margin-top: 28px;
+        }
+        .info-section h2 {
+            font-size: 1.15rem;
+            color: var(--text-color);
+            border-bottom: 2px solid #ffe3e8;
+            padding-bottom: 8px;
+            margin-bottom: 12px;
+        }
+        .info-section h3 { font-size: 0.98rem; margin: 14px 0 6px; color: var(--primary-color); }
+        .info-section p, .info-section li { font-size: 0.9rem; color: #555; margin-bottom: 6px; }
+        .info-section ul { padding-left: 20px; }
 
         .modal {
             display: none;
@@ -254,22 +241,12 @@
         .quiz-opt-btn:hover { background: #e7f5ff; border-color: var(--secondary-color); }
         .quiz-result { font-weight: bold; margin-bottom: 12px; font-size: 1rem; }
     </style>
-    </style>
-<meta property="og:type" content="website" />
-<meta property="og:url" content="https://women-dictionary.com/" />
-<meta property="og:title" content="여자어 대사전 - 그 말의 진짜 의미 번역기" />
-<meta property="og:description" content="알쏭달쏭한 연애·일상 속 여자어, 지금 바로 진짜 뜻을 검색해 보세요!" />
-<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6339568964008286"
-     crossorigin="anonymous"></script>
-</head>
-    <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6339568964008286"
-     crossorigin="anonymous"></script>
 </head>
 <body>
 
     <header>
         <div class="header-container">
-            <h1 onclick="showDictionaryView()">📖 여자어 대사전 (300선 완결)</h1>
+            <h1 onclick="showDictionaryView()">📖 여자어 대사전 (Women Dictionary)</h1>
             
             <div class="action-group">
                 <button class="action-btn random-btn" onclick="openRandomModal()">🎲 랜덤 추출</button>
@@ -290,14 +267,16 @@
         </div>
     </header>
 
-    <!-- 📢 [광고 영역 1] 상단 광고 배너 -->
-    <div class="ad-container top-ad">
-        <!-- Google AdSense 스크립트 코드 입력 위치 -->
-        <span>📢 [광고 영역] 상단 배너 광고 공간</span>
-    </div>
-
     <main>
-        <div class="dictionary-list" id="dictionaryList"></div>
+        <div class="dictionary-list" id="dictionaryList">
+            <!-- 구글 봇 크롤링용 기본 정적 안내 콘텐츠 (JS 실행 시 전체 사전으로 교체됨) -->
+            <div class="card">
+                <h2 class="word-title">여자어 대사전 - 진짜 속마음과 현명한 대처법</h2>
+                <p class="desc-text" style="margin-top:8px;">
+                    연애와 일상, 직장 생활에서 자주 등장하는 알쏭달쏭한 '여자어' 표현의 직역과 의역(속마음), 실전 대화 예시, 그리고 갈등을 줄이는 권장 대처법을 정리한 온라인 커뮤니케이션 사전입니다.
+                </p>
+            </div>
+        </div>
 
         <div id="quizView">
             <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 16px;">
@@ -309,21 +288,51 @@
             <div class="quiz-result" id="quizResult"></div>
             <button id="nextQuizBtn" class="action-btn quiz-btn" style="width: 100%; display: none;" onclick="generateQuiz()">다음 문제 풀기 ➔</button>
         </div>
+
+        <!-- 애드센스 승인 필수 정적 콘텐츠: 대화 가이드 / 사이트 소개 / 개인정보처리방침 -->
+        <section id="guide" class="info-section">
+            <h2>💡 오해를 줄이는 커뮤니케이션 3대 원칙</h2>
+            <p>이른바 '여자어' 표현들은 상대를 시험하려는 의도보다, 감정을 직접적으로 표현했을 때 갈등이 커질까 봐 걱정하는 배려와 방어 심리에서 비롯되는 경우가 많습니다.</p>
+            <ul>
+                <li><strong>문자 그대로의 정보보다 감정 맥락 읽기:</strong> "괜찮아", "됐어" 같은 짧은 단답 뒤에는 말로 다 하지 못한 아쉬움이 숨어 있을 확률이 높습니다.</li>
+                <li><strong>해결책 제시보다 공감 우선하기:</strong> 대화의 목적이 문제 해결인지 감정 해소인지 먼저 파악하세요. 대부분의 일상 대화는 정서적 지지를 확인하는 과정입니다.</li>
+                <li><strong>선택지를 좁혀서 제안하기:</strong> 막연한 질문 대신 구체적인 2~3가지 대안을 제시하면 상대방의 결정 부담을 줄여주고 배려심을 전달할 수 있습니다.</li>
+            </ul>
+        </section>
+
+        <section id="about" class="info-section">
+            <h2>ℹ️ 사이트 소개 (About)</h2>
+            <p><strong>여자어 대사전(women-dictionary.com)</strong>은 연인, 부부, 친구, 직장 동료 사이에서 흔히 발생하는 언어적 오해를 줄이고 건강한 소통 문화를 돕기 위해 제작되었습니다.</p>
+            <p>각 표현을 위험도(안전·주의·경보·지뢰)로 분류하고 직역, 의역, 실전 용례, 권장 대처법을 체계적으로 제공하며, 실전 위기탈출 퀴즈와 랜덤 추출 기능을 통해 재미있게 대화 센스를 익힐 수 있습니다.</p>
+        </section>
+
+        <section id="privacy" class="info-section">
+            <h2>🔒 개인정보처리방침 (Privacy Policy)</h2>
+            <h3>1. 수집하는 개인정보 항목 및 목적</h3>
+            <p>본 사이트는 별도의 회원가입 없이 모든 콘텐츠를 자유롭게 열람할 수 있습니다. 광고 및 제휴 문의를 이메일로 보내시는 경우 회신을 위해 발신자의 이메일 주소와 문의 내용이 수집될 수 있으며, 문의 응대 목적 외에는 사용되지 않습니다.</p>
+            <h3>2. 쿠키(Cookie) 및 맞춤형 광고 안내</h3>
+            <p>본 사이트는 사용자 경험 개선 및 광고 게재를 위해 Google AdSense 등 제3자 광고 서비스를 이용합니다. Google을 포함한 제3자 공급업체는 사용자의 이전 웹사이트 방문 기록을 기반으로 광고를 게재하기 위해 쿠키를 사용합니다. 사용자는 Google 광고 설정 페이지를 방문하여 맞춤형 광고를 사용 중지할 수 있습니다.</p>
+            <h3>3. 운영자 연락처</h3>
+            <p>사이트 이용, 콘텐츠 수정 제안 및 광고·제휴 문의: <strong>2917526@gmail.com</strong></p>
+        </section>
     </main>
 
-    <!-- 📢 [광고 영역 3] 하단 광고 배너 -->
-    <div class="ad-container bottom-ad">
-        <!-- Google AdSense 스크립트 코드 입력 위치 -->
-        <span>📢 [광고 영역] 하단 배너 광고 공간</span>
-    </div>
-    <footer style="text-align: center; padding: 20px 16px; margin-top: 30px; color: #888; font-size: 0.8rem; border-top: 1px solid var(--border-color);">
-        <p>© 2026 여자어 대사전. All rights reserved.</p>
-      <p style="margin-top: 6px;">
-    <a href="#" onclick="alert('본 사이트는 사용자 경험 개선 및 구글 애드센스 광고 제공을 위해 쿠키를 사용할 수 있습니다.'); return false;" style="color: #666; text-decoration: underline;">개인정보처리방침</a>
-    <span style="margin: 0 6px; color: #ccc;">|</span>
-    <a href="#" onclick="navigator.clipboard?.writeText('2917526@gmail.com'); alert('광고 및 제휴 문의 이메일이 복사되었습니다.\n\n문의처: 2917526@gmail.com'); return false;" style="color: #666; text-decoration: underline;">광고문의</a>
-  </p>
+    <footer style="text-align: center; padding: 24px 16px; margin-top: 30px; color: #888; font-size: 0.82rem; border-top: 1px solid var(--border-color);">
+        <p>© 2026 여자어 대사전 (women-dictionary.com). All rights reserved.</p>
+        <p style="margin-top: 8px;">
+            <a href="#guide" style="color: #666; text-decoration: underline;">대화 원칙</a>
+            <span style="margin: 0 6px; color: #ccc;">|</span>
+            <a href="#about" style="color: #666; text-decoration: underline;">사이트 소개</a>
+            <span style="margin: 0 6px; color: #ccc;">|</span>
+            <a href="#privacy" style="color: #666; text-decoration: underline;">개인정보처리방침</a>
+            <span style="margin: 0 6px; color: #ccc;">|</span>
+            <a href="#" onclick="navigator.clipboard?.writeText('2917526@gmail.com'); alert('광고 및 제휴 문의 이메일이 복사되었습니다.\n\n문의처: 2917526@gmail.com'); return false;" style="color: #666; text-decoration: underline;">광고문의</a>
+        </p>
+        <div style="text-align: center; margin-top: 16px;">
+            <img src="https://api.visitorbadge.io/api/visitors?path=https%3A%2F%2Fwomen-dictionary.com&label=방문자&countColor=%23263759" alt="방문자 수" />
+        </div>
     </footer>
+
     <div class="modal" id="randomModal">
         <div class="modal-content">
             <span class="close-btn" onclick="closeRandomModal()">&times;</span>
@@ -334,7 +343,7 @@
     </div>
 
     <script>
-        const dictionaryData = [
+               const dictionaryData = [
             {
                 word: "가도 돼? / 다녀와",
                 pos: "허락형 구어체",
@@ -2906,12 +2915,8 @@
                 return;
             }
 
-            // 💡 [수정 완료] 카드가 10개 누적될 때마다 리스트 중간 광고 삽입
-            data.forEach((item, index) => {
+            data.forEach((item) => {
                 listEl.innerHTML += createCardHtml(item);
-                if ((index + 1) % 10 === 0 && index !== data.length - 1) {
-                    listEl.innerHTML += createInFeedAdHtml();
-                }
             });
         }
 
